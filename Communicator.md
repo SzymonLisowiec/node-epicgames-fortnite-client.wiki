@@ -1,0 +1,1 @@
+This object is extended by [`Communicator`](https://github.com/SzymonLisowiec/node-epicgames-client/wiki/Communicator) from [`node-epicgames-client`](https://github.com/SzymonLisowiec/node-epicgames-client), so is the same. 
