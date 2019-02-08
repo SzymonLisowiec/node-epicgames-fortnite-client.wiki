@@ -1,1 +1,1 @@
-This object is extended by [`Communicator`](https://github.com/SzymonLisowiec/node-epicgames-client/wiki/Communicator) from [`node-epicgames-client`](https://github.com/SzymonLisowiec/node-epicgames-client), so is the same. 
+This object is extended by [`Communicator`](https://github.com/SzymonLisowiec/node-epicgames-client/wiki/Communicator) from [`node-epicgames-client`](https://github.com/SzymonLisowiec/node-epicgames-client), so is the same. When you has run a game, launcher's communicator has been ignoring, because game's communicator have higher priority.
