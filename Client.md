@@ -1,6 +1,6 @@
 ## Options
 
-- use_waiting_room [`Boolean`]
+- useWaitingRoom [`Boolean`]
 - http [`Object`] - settings for library [`request`](https://github.com/request/request)
 
 # Methods
