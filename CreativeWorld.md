@@ -2,7 +2,7 @@
 # Properties
 
 - __code__ [`String`]
-- __author__ [[`User`](https://github.com/SzymonLisowiec/node-epicgames-client/wiki/User)]
+- __creatorTag__ [`String`]
 - __title__ [`String`]
 - __description__ [`String`]
 - __type__ [`String`]
