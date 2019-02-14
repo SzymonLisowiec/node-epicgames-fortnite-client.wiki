@@ -1,7 +1,29 @@
-## Options
+# Options
 
 - useWaitingRoom [`Boolean`]
 - http [`Object`] - settings for library [`request`](https://github.com/request/request)
+
+# Properties
+
+## Generals
+
+- __inventory__ [[`Inventory`](https://github.com/SzymonLisowiec/node-epicgames-fortnite-client/wiki/Inventory)]
+- __purchasesHistory__ [`Object`]
+
+## Battle Royale
+
+- __giftsHistory__ [`Object`] - history of sent gifts
+- __countOfSentGifts__ [`Integer`]
+- __countOfReceivedGifts__ [`Integer`]
+- __canSendGifts__ [`Boolean`]
+- __canReceiveGifts__ [`Boolean`]
+- __usedCreatorTag__ [`Object`]
+- __countUsedRefunds__ [`Integer`]
+- __countPossibleRefunds__ [`Integer`]
+
+## Save The World
+
+- __PVEBase__ [`Object`]
 
 # Methods
 
@@ -38,6 +60,8 @@
 > Returns an object of statistics for the Battle Royale mode.
 * __user__ [`String`] - account's id or display name
 * __inputType__ [[`EInputType`](https://github.com/SzymonLisowiec/node-epicgames-client/wiki/Enums#einputtype)](optional)
+
+### 
 
 Example for `EInputType.MouseAndKeyboard`
 ```
