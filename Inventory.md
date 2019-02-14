@@ -18,4 +18,4 @@
 
 ## addItems(items)
 > Adds items to inventory.
-- __item__ [`Array of [Item](https://github.com/SzymonLisowiec/node-epicgames-fortnite-client/wiki/Item)`]
+- __item__ [`Array` of [`Item`](https://github.com/SzymonLisowiec/node-epicgames-fortnite-client/wiki/Item)]
