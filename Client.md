@@ -15,7 +15,7 @@
 
 ### setLanguage(language)
 > Sets language for client.
-* __language__ {_string_} - Language Code Identified e.g. `en-US`, `pl-PL` (or `pl`)
+* __language__ [`String`] - Language Code Identified e.g. `en-US`, `pl-PL` (or `pl`)
 
 ### getSubgames()
 > Returns an object with all subgames (e.g. Battle Royale, Save The World, Creative) and last modified time.
@@ -34,10 +34,26 @@
 ### getNewsBR()
 > Returns an object with list of news for subgame Battle Royale and last modified time.
 
-### getStatsBR(id[, time='alltime'])
-> Returns an object of statistics for the Battle Royale mode. An object is divided on platforms with objects, which is divided on game's modes (solo/duo/squad).
-* __id__ {_string_} - account's id or display name
-* __time__ {_string_} - `weekly` or `alltime`
+### getStatsBR(user, inputType)
+> Returns an object of statistics for the Battle Royale mode.
+* __user__ [`String`] - account's id or display name
+* __inputType__ [[`EInputType`](https://github.com/SzymonLisowiec/node-epicgames-client/wiki/Enums#einputtype)](optional)
+
+Example for `EInputType.MouseAndKeyboard`
+```
+{
+  "defaultduo": {
+    "kills": 4,
+    "score": 3084,
+    "playersOutLived": 1428,
+    "matchesPlayed": 59,
+    "minutesPlayed": 181,
+    "placeTop12": 10,
+    "lastModified": "2019-02-06T15:46:58.000Z"
+  },
+  ...
+}
+```
 
 ### getStoreFeaturedItems()
 > Returns list of store featured items
@@ -63,7 +79,7 @@
 
 ### getCreativeWorld(code)
 > Returns informations about creative world.
-* __code__ {_string_} - creative world's share code
+* __code__ [`String`] - creative world's share code
 
 ### getFavoriteCreativeWorlds()
 > Returns list of your creative worlds.
