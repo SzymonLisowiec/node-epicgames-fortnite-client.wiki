@@ -88,8 +88,9 @@ Example for `EInputType.MouseAndKeyboard`
 ### getTournaments()
 > Returns an object with list of tournaments and last modified time.
 
-### getAllGameModes()
+### getPlaylist(onlyActive)
 > Returns an object with list of all game modes and last modified time.
+- __onlyActive__ [`Boolean`] - set to true if you want get only currently playable game modes.
 
 ## Save The World (PVE)
 
