@@ -1,14 +1,14 @@
-# Example
+## Example
 ```javascript
 const {
   ESubGame
 } = require('epicgames-fortnite-client');
 ```
 
-# Enums
+## Enums
 
-## ESubGame
+### ESubGame
 
-#### SaveTheWorld
-#### BattleRoyale
-#### Creative
+##### SaveTheWorld
+##### BattleRoyale
+##### Creative
