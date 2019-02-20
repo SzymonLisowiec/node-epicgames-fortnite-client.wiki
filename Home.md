@@ -29,7 +29,7 @@ eg.init().then(async (success) => {
     throw new Error('Cannot login on EpicGames account.');
     
   const fortnite = await eg.runGame(Fortnite);
-  const br = await eg.runSubGame(ESubGame.BattleRoyale);
+  const br = await fortnite.runSubGame(ESubGame.BattleRoyale);
 
   let stats = await br.getStatsForPlayer('Kysune');
 
