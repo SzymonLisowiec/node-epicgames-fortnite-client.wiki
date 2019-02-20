@@ -11,27 +11,29 @@ Check our discord server: https://discord.gg/HxGfuEx
 
 # Example
 ```javascript
-const { Client, EInputType } = require('epicgames-client');
+const EGClient = require('epicgames-client').Client;
 const Fortnite = require('epicgames-fortnite-client');
+const { ESubGame } = Fortnite;
 
-let client = new Client({
-    email: 'EMAIL',
-    password: 'PASSWORD'
+let eg = new EGClient({
+  email: 'EMAIL',
+  password: 'PASSWORD'
 });
 
-client.init().then(async (success) => {
-	
-	if(!success)
-		throw new Error('Cannot initialize EpicGames launcher.');
+eg.init().then(async (success) => {
+  
+  if(!success)
+    throw new Error('Cannot initialize EpicGames launcher.');
+    
+  if(!await eg.login())
+    throw new Error('Cannot login on EpicGames account.');
+    
+  const fortnite = await eg.runGame(Fortnite);
+  const br = await eg.runSubGame(ESubGame.BattleRoyale);
 
-	if(!await client.login())
-		throw new Error('Cannot login on EpicGames account.');
+  let stats = await br.getStatsForPlayer('Kysune');
 
-	let fortnite = await client.runGame(Fortnite);
-
-	let stats = await fortnite.getStatsBR('Kysune', EInputType.MouseAndKeyboard);
-	
-	console.dir(stats);
+  console.dir(stats);
 
 });
 ```
