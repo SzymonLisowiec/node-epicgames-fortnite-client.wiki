@@ -1,15 +1,15 @@
-# Description
+## Description
 Unofficial Fortnite client in javascript.
 
-# Installation
+## Installation
 ```
 npm i epicgames-fortnite-client --save
 ```
 
-# Do you need help?
+## Do you need help?
 Check our discord server: https://discord.gg/HxGfuEx
 
-# Example
+## Example
 ```javascript
 const EGClient = require('epicgames-client').Client;
 const Fortnite = require('epicgames-fortnite-client');
