@@ -8,9 +8,9 @@
 ## getItem(id)
 > Returns one item by id.
 
-## findItemsByTemplate(template)
+## findItemsByClass(class)
 > Returns array of items matching to template.
-- __template__ [`String`] - e.g. `HomebaseBannerColor`, `HomebaseBannerIcon`, `AthenaCharacter`
+- __class__ [`String`] - e.g. `HomebaseBannerColor`, `HomebaseBannerIcon`, `AthenaCharacter`
 
 ## addItem(item)
 > Adds item to inventory.
@@ -18,4 +18,4 @@
 
 ## addItems(items)
 > Adds items to inventory.
-- __item__ [`Array` of [`Item`](https://github.com/SzymonLisowiec/node-epicgames-fortnite-client/wiki/Item)]
+- __item__ [[`Item[]`](https://github.com/SzymonLisowiec/node-epicgames-fortnite-client/wiki/Item)]
