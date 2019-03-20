@@ -1,6 +1,7 @@
 ## Options
 
 - useWaitingRoom [`Boolean`]
+- useCommunicator [`Boolean`]
 - http [`Object`] - settings for library [`request`](https://github.com/request/request)
 
 ## Properties
