@@ -1,6 +1,6 @@
 ```javascript
 const fortnite = await eg.runGame(Fortnite);
-const br = await eg.runSubGame(ESubGame.SaveTheWorld);
+const br = await fortnite.runSubGame(ESubGame.SaveTheWorld);
 ```
 
 ## Properties
